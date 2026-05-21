@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Доставка бетона в Москве | БетонТранс</title>
+  <meta name="description" content="Доставка бетона в Москве за 24 часа. Бетон М100, М200, М300, М400 с гарантией качества.">
+  <meta name="theme-color" content="#080809">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="БетонТранс">
+  <meta property="og:title" content="Доставка бетона в Москве | БетонТранс">
+  <meta property="og:description" content="Доставка бетона в Москве за 24 часа. Бетон М100, М200, М300, М400 с гарантией качества. Собственный автопарк и завод.">
+  <meta property="og:image" content="images/hero.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Бетономешалка на строительной площадке — БетонТранс">
+  <meta property="og:url" content="">
+  <link rel="canonical" href="">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Доставка бетона в Москве | БетонТранс">
+  <meta name="twitter:description" content="Доставка бетона за 24 часа. Бетон всех марок с гарантией качества.">
+  <meta name="twitter:image" content="images/hero.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,400;0,500;0,700;1,400&family=Roboto+Mono:wght@500;700&family=Russo+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="loader" id="loader" aria-hidden="true">
+    <span class="loader__line"></span>
+    <span class="loader__count" aria-hidden="true">00</span>
+    <span class="loader__text">БетонТранс</span>
+  </div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="header" id="header">
+    <div class="header__bar">
+      <a href="#hero" class="logo" aria-label="БетонТранс — на главную">
+        <span class="logo__mono">BT</span>
+        <span class="logo__word">Бетон<span>Транс</span></span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li><a href="#advantages" class="nav__link" data-nav>Преимущества</a></li>
+          <li><a href="#services" class="nav__link" data-nav>Марки</a></li>
+          <li><a href="#process" class="nav__link" data-nav>Процесс</a></li>
+          <li><a href="#calculator" class="nav__link" data-nav>Расчёт</a></li>
+          <li><a href="#contact" class="nav__link" data-nav>Контакты</a></li>
+        </ul>
+      </nav>
+      <div class="header__actions">
+        <a href="tel:+79991234567" class="header__tel">+7 (999) 123-45-67</a>
+        <button type="button" class="btn btn--accent btn--sm" data-scroll="#contact">Звонок</button>
+        <a href="tel:+79991234567" class="header__phone" aria-label="Позвонить +7 (999) 123-45-67">
+          <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M6.8 3.5h2.1c.4 0 .8.3.9.7l.9 3.1a1 1 0 0 1-.2 1l-1.2 1.2a9 9 0 0 0 4.2 4.2l1.2-1.2a1 1 0 0 1 1-.2l3.1.9c.4.1.7.5.7.9v2.1a1 1 0 0 1-1 1C9.2 16.5 3.5 10.8 3.5 5a1 1 0 0 1 1-1.5z" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <button type="button" class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="nav-overlay" id="navOverlay" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero__grid section__shell">
+        <div class="hero__intro">
+          <p class="hero__meta hero__split">
+            <span class="hero__chapter">Москва и МО</span>
+            <span class="hero__meta-dot" aria-hidden="true">·</span>
+            <span class="hero__index">Глава 01</span>
+          </p>
+          <p class="hero__eyebrow hero__split">
+            <span class="hero__eyebrow-mark" aria-hidden="true"></span>
+            Собственный завод · ГОСТ 7473-2010
+          </p>
+          <h1 class="hero__title">
+            <span class="hero__title-line hero__split">Доставка</span>
+            <span class="hero__title-line hero__title-line--accent hero__split">бетона</span>
+            <span class="hero__title-line hero__title-line--sub hero__split">в Москве</span>
+          </h1>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__panel">
+            <span class="hero__panel-rail" aria-hidden="true"></span>
+            <div class="hero__parallax" id="heroParallax">
+              <img
+                src="images/hero.png"
+                srcset="images/hero.png 1920w"
+                sizes="(max-width: 959px) 100vw, 46vw"
+                alt="Бетономешалка и инженер на строительной площадке"
+                class="hero__photo"
+                width="1920"
+                height="1080"
+                loading="eager"
+                fetchpriority="high"
+                decoding="async"
+              >
+            </div>
+            <div class="hero__panel-fade" aria-hidden="true"></div>
+            <div class="hero__panel-grain" aria-hidden="true"></div>
+            <p class="hero__caption">
+              <span class="hero__caption-kicker">Парк</span>
+              <span class="hero__caption-text">Собственный автопарк · подача на объект</span>
+            </p>
+          </div>
+        </div>
+
+        <div class="hero__body">
+          <p class="hero__lead hero__split">Подача в согласованное окно. Собственный завод, контроль прочности, марки М100–М400.</p>
+          <div class="hero__actions hero__split">
+            <button type="button" class="btn btn--accent btn--lg" data-scroll="#calculator">
+              <span>Рассчитать объём</span>
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="1.2"/></svg>
+            </button>
+            <a href="tel:+79991234567" class="btn btn--ghost btn--lg">+7 (999) 123-45-67</a>
+          </div>
+          <dl class="hero__proof hero__split">
+            <div class="hero__proof-item hero__proof-item--lead">
+              <dt>Срок подачи</dt>
+              <dd><span class="hero__proof-num">24</span><span class="hero__proof-unit">часа</span></dd>
+            </div>
+            <div class="hero__proof-item">
+              <dt>Автопарк</dt>
+              <dd><span class="hero__proof-num">15</span><span class="hero__proof-unit">машин</span></dd>
+            </div>
+            <div class="hero__proof-item">
+              <dt>Рейтинг</dt>
+              <dd><span class="hero__proof-num">4.9</span></dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+
+      <div class="hero__footer section__shell">
+        <button type="button" class="hero__scroll" data-scroll="#advantages" aria-label="К преимуществам">
+          <span class="hero__scroll-label">Листать</span>
+          <span class="hero__scroll-track" aria-hidden="true"><span class="hero__scroll-thumb"></span></span>
+        </button>
+      </div>
+
+      <div class="proof-band" aria-label="Ключевые факты">
+        <div class="proof-band__inner section__shell">
+          <ul class="proof-band__list">
+            <li>ГОСТ 7473-2010</li>
+            <li>Собственный завод</li>
+            <li>Оплата по факту</li>
+            <li>Договор с НДС</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section manifest" id="advantages">
+      <div class="section__shell">
+        <header class="chapter reveal">
+          <div class="chapter__row">
+            <span class="chapter__index">01</span>
+            <span class="chapter__rule" aria-hidden="true"></span>
+          </div>
+          <div class="chapter__grid">
+            <h2 class="chapter__title">Инженерная дисциплина</h2>
+            <p class="chapter__lede">Полный цикл — от завода до заливки. Работаем с частными застройщиками и генподрядчиками без посредников.</p>
+          </div>
+        </header>
+
+        <div class="manifest__grid">
+          <article class="manifest__cell manifest__cell--lead">
+            <span class="manifest__index">01</span>
+            <h3 class="manifest__title">Собственный автопарк</h3>
+            <p class="manifest__text">15 бетономешалок и 8 насосов. Каждая подача — под контролем диспетчерской.</p>
+            <span class="manifest__stat" aria-hidden="true">15+</span>
+          </article>
+          <article class="manifest__cell">
+            <span class="manifest__index">02</span>
+            <h3 class="manifest__title">ГОСТ качество</h3>
+            <p class="manifest__text">Лаборатория каждой партии. Паспорт прочности в поставке.</p>
+          </article>
+          <article class="manifest__cell">
+            <span class="manifest__index">03</span>
+            <h3 class="manifest__title">День в день</h3>
+            <p class="manifest__text">Заявка до 14:00 — подача в согласованное окно.</p>
+          </article>
+          <article class="manifest__cell manifest__cell--night">
+            <span class="manifest__grid-bg" aria-hidden="true"></span>
+            <div class="manifest__night-inner">
+              <div class="manifest__night-head">
+                <span class="manifest__index">04</span>
+                <h3 class="manifest__title">Ночные заливки</h3>
+                <p class="manifest__text">Диспетчерская на связи круглосуточно. Согласуем ночное окно с УК и генподрядчиком — подача без срыва графика объекта.</p>
+              </div>
+              <dl class="manifest__night-facts">
+                <div class="manifest__night-fact">
+                  <dt>Окно подачи</dt>
+                  <dd>22:00 — 06:00</dd>
+                </div>
+                <div class="manifest__night-fact">
+                  <dt>Старт заливки</dt>
+                  <dd>от 2 часов</dd>
+                </div>
+                <div class="manifest__night-fact">
+                  <dt>На объекте</dt>
+                  <dd>Насос + миксер</dd>
+                </div>
+              </dl>
+            </div>
+            <span class="manifest__stat" aria-hidden="true">24/7</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section grades" id="services">
+      <div class="section__shell">
+        <header class="chapter chapter--spread reveal">
+          <div class="chapter__row">
+            <span class="chapter__index">02</span>
+            <span class="chapter__rule" aria-hidden="true"></span>
+          </div>
+          <div class="chapter__grid chapter__grid--spread">
+            <h2 class="chapter__title">Марки бетона</h2>
+            <p class="chapter__lede chapter__lede--tight">Техническая спецификация. Цены без доставки · минимум 3 м³.</p>
+            <button type="button" class="btn btn--ghost" data-scroll="#calculator">Открыть расчёт</button>
+          </div>
+        </header>
+
+        <div class="grade-catalog">
+          <div class="grade-stack">
+            <article class="grade-panel" data-grade="M100" tabindex="0">
+              <div class="grade-panel__head">
+                <h3 class="grade-panel__code">М100</h3>
+                <div class="grade-panel__labels">
+                  <span class="grade-panel__index">01</span>
+                  <span class="grade-panel__tag">Базовый</span>
+                </div>
+              </div>
+              <p class="grade-panel__desc">Подбетонка, отмостки, подготовительные работы.</p>
+              <ul class="grade-panel__meta">
+                <li><span class="grade-panel__meta-k">Прочность</span><span class="grade-panel__meta-v">100 кг/см²</span></li>
+                <li><span class="grade-panel__meta-k">Мин. заказ</span><span class="grade-panel__meta-v">3 м³</span></li>
+              </ul>
+              <div class="grade-panel__foot">
+                <p class="grade-panel__price"><span class="grade-panel__price-value">3 500</span><span class="grade-panel__price-unit">₽/м³</span></p>
+                <button type="button" class="btn btn--ghost btn--sm btn--block" data-scroll="#contact" data-grade="M100">Заказать</button>
+              </div>
+            </article>
+
+            <article class="grade-panel" data-grade="M200" tabindex="0">
+              <div class="grade-panel__head">
+                <h3 class="grade-panel__code">М200</h3>
+                <div class="grade-panel__labels">
+                  <span class="grade-panel__index">02</span>
+                  <span class="grade-panel__tag">Популярный</span>
+                </div>
+              </div>
+              <p class="grade-panel__desc">Фундаменты, стяжка, частное строительство.</p>
+              <ul class="grade-panel__meta">
+                <li><span class="grade-panel__meta-k">Прочность</span><span class="grade-panel__meta-v">200 кг/см²</span></li>
+                <li><span class="grade-panel__meta-k">Мин. заказ</span><span class="grade-panel__meta-v">3 м³</span></li>
+              </ul>
+              <div class="grade-panel__foot">
+                <p class="grade-panel__price"><span class="grade-panel__price-value">4 200</span><span class="grade-panel__price-unit">₽/м³</span></p>
+                <button type="button" class="btn btn--ghost btn--sm btn--block" data-scroll="#contact" data-grade="M200">Заказать</button>
+              </div>
+            </article>
+
+            <article class="grade-panel grade-panel--pick grade-panel--active" data-grade="M300" tabindex="0">
+              <div class="grade-panel__head">
+                <h3 class="grade-panel__code">М300</h3>
+                <div class="grade-panel__labels">
+                  <span class="grade-panel__index">03</span>
+                  <span class="grade-panel__tag grade-panel__tag--accent">Хит</span>
+                </div>
+              </div>
+              <p class="grade-panel__desc">Монолит, плиты, колонны — оптимальный баланс прочности и цены.</p>
+              <ul class="grade-panel__meta">
+                <li><span class="grade-panel__meta-k">Прочность</span><span class="grade-panel__meta-v">300 кг/см²</span></li>
+                <li><span class="grade-panel__meta-k">Мин. заказ</span><span class="grade-panel__meta-v">3 м³</span></li>
+              </ul>
+              <div class="grade-panel__foot">
+                <p class="grade-panel__price"><span class="grade-panel__price-value">5 100</span><span class="grade-panel__price-unit">₽/м³</span></p>
+                <button type="button" class="btn btn--accent btn--sm btn--block" data-scroll="#contact" data-grade="M300">Заказать</button>
+              </div>
+            </article>
+
+            <article class="grade-panel" data-grade="M400" tabindex="0">
+              <div class="grade-panel__head">
+                <h3 class="grade-panel__code">М400</h3>
+                <div class="grade-panel__labels">
+                  <span class="grade-panel__index">04</span>
+                  <span class="grade-panel__tag">Премиум</span>
+                </div>
+              </div>
+              <p class="grade-panel__desc">Мосты, многоэтажки, промышленные и ответственные объекты.</p>
+              <ul class="grade-panel__meta">
+                <li><span class="grade-panel__meta-k">Прочность</span><span class="grade-panel__meta-v">400 кг/см²</span></li>
+                <li><span class="grade-panel__meta-k">Мин. заказ</span><span class="grade-panel__meta-v">3 м³</span></li>
+              </ul>
+              <div class="grade-panel__foot">
+                <p class="grade-panel__price"><span class="grade-panel__price-value">6 200</span><span class="grade-panel__price-unit">₽/м³</span></p>
+                <button type="button" class="btn btn--ghost btn--sm btn--block" data-scroll="#contact" data-grade="M400">Заказать</button>
+              </div>
+            </article>
+          </div>
+
+          <footer class="grade-catalog__foot">
+            <p>Цены без доставки · минимум 3 м³ · ГОСТ 7473-2010</p>
+            <button type="button" class="btn btn--ghost btn--sm" data-scroll="#calculator">Рассчитать с доставкой</button>
+          </footer>
+        </div>
+      </div>
+    </section>
+
+    <section class="section process" id="process">
+      <div class="section__shell">
+        <header class="chapter reveal">
+          <div class="chapter__row">
+            <span class="chapter__index">03</span>
+            <span class="chapter__rule" aria-hidden="true"></span>
+          </div>
+          <h2 class="chapter__title">От заявки до заливки</h2>
+        </header>
+
+        <div class="process__wrap reveal">
+          <div class="process__track" aria-hidden="true">
+            <span class="process__track-fill" id="processTrackFill"></span>
+          </div>
+          <ol class="process__rail">
+          <li class="process__step" data-step="1">
+            <span class="process__num">01</span>
+            <div class="process__body">
+              <h3>Заявка</h3>
+              <p>Звонок или форма. Уточняем марку, объём, адрес.</p>
+            </div>
+          </li>
+          <li class="process__step" data-step="2">
+            <span class="process__num">02</span>
+            <div class="process__body">
+              <h3>Расчёт</h3>
+              <p>Фиксируем цену и окно подачи на объект.</p>
+            </div>
+          </li>
+          <li class="process__step" data-step="3">
+            <span class="process__num">03</span>
+            <div class="process__body">
+              <h3>Производство</h3>
+              <p>Завод готовит партию. Лаборатория — паспорт качества.</p>
+            </div>
+          </li>
+          <li class="process__step process__step--finale" data-step="4">
+            <span class="process__num">04</span>
+            <div class="process__body">
+              <h3>Доставка</h3>
+              <p>Бетономешалка в согласованное время. Подача на объект.</p>
+            </div>
+          </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-bridge" aria-hidden="true">
+      <div class="section__shell section-bridge__inner">
+        <span>Расчёт сметы</span>
+        <span class="section-bridge__line"></span>
+        <span>04</span>
+      </div>
+    </div>
+
+    <section class="section deck" id="calculator">
+      <div class="deck__bg" aria-hidden="true"></div>
+      <div class="section__shell deck__shell">
+        <div class="deck__intro reveal">
+          <header class="chapter chapter--light">
+            <div class="chapter__row">
+              <span class="chapter__index">04</span>
+              <span class="chapter__rule" aria-hidden="true"></span>
+            </div>
+            <h2 class="chapter__title">Расчёт сметы</h2>
+          </header>
+          <p class="deck__lede">Выберите марку и объём — смета обновляется сразу. Для заказа с доставкой оставьте заявку.</p>
+
+          <dl class="deck__snapshot" aria-live="polite" aria-atomic="true">
+            <div class="deck__snapshot-item">
+              <dt>Марка</dt>
+              <dd id="calcSnapshotGrade">M300</dd>
+            </div>
+            <div class="deck__snapshot-item">
+              <dt>Тариф</dt>
+              <dd id="calcSnapshotRate">5 100 ₽/м³</dd>
+            </div>
+            <div class="deck__snapshot-item">
+              <dt>Объём</dt>
+              <dd id="calcSnapshotVolume">10 м³</dd>
+            </div>
+            <div class="deck__snapshot-item">
+              <dt>Скидка</dt>
+              <dd id="calcSnapshotDiscount">—</dd>
+            </div>
+          </dl>
+
+          <div class="deck__tiers">
+            <h3 class="deck__tiers-title">Справочник марок</h3>
+            <ul class="deck__tier-list">
+              <li class="deck__tier" data-grade-ref="M100"><span class="deck__tier-grade">M100</span><span class="deck__tier-price">3 500 ₽</span></li>
+              <li class="deck__tier" data-grade-ref="M200"><span class="deck__tier-grade">M200</span><span class="deck__tier-price">4 200 ₽</span></li>
+              <li class="deck__tier deck__tier--active" data-grade-ref="M300"><span class="deck__tier-grade">M300</span><span class="deck__tier-price">5 100 ₽</span></li>
+              <li class="deck__tier" data-grade-ref="M400"><span class="deck__tier-grade">M400</span><span class="deck__tier-price">6 200 ₽</span></li>
+            </ul>
+          </div>
+
+          <p class="deck__delivery">Цены без доставки. Менеджер уточнит адрес, подъезд и окно подачи миксера.</p>
+
+          <ul class="deck__chips" aria-label="Условия расчёта">
+            <li>Мин. 3 м³</li>
+            <li>Без доставки</li>
+            <li>−5% от 50 м³</li>
+          </ul>
+        </div>
+
+        <div class="calc-panel reveal">
+          <form class="calc-panel__form control-deck__form" id="calculatorForm" novalidate>
+            <section class="calc-panel__card">
+              <header class="calc-panel__card-head">
+                <span class="calc-panel__step">01</span>
+                <h3 class="calc-panel__card-title">Марка бетона</h3>
+              </header>
+              <div class="grade-picker" id="gradePicker" role="group" aria-label="Выбор марки бетона">
+                <button type="button" class="grade-picker__btn" data-grade="M100" data-price="3500" aria-pressed="false">M100</button>
+                <button type="button" class="grade-picker__btn" data-grade="M200" data-price="4200" aria-pressed="false">M200</button>
+                <button type="button" class="grade-picker__btn grade-picker__btn--active" data-grade="M300" data-price="5100" aria-pressed="true">M300</button>
+                <button type="button" class="grade-picker__btn" data-grade="M400" data-price="6200" aria-pressed="false">M400</button>
+              </div>
+              <select id="grade" name="grade" class="visually-hidden" tabindex="-1" aria-hidden="true">
+                <option value="M100">M100</option>
+                <option value="M200">M200</option>
+                <option value="M300" selected>M300</option>
+                <option value="M400">M400</option>
+              </select>
+            </section>
+
+            <section class="calc-panel__card control-deck__block" id="volumeBlock">
+              <header class="calc-panel__card-head">
+                <span class="calc-panel__step">02</span>
+                <h3 class="calc-panel__card-title">Объём заказа</h3>
+                <p class="calc-panel__readout">
+                  <span class="control-deck__readout" id="volumeDisplay" aria-live="polite" aria-atomic="true">10</span>
+                  <span class="control-deck__readout-unit">м³</span>
+                </p>
+              </header>
+              <div class="control-deck__stepper">
+                <button type="button" class="control-deck__step" id="volumeDown" aria-label="Уменьшить объём на 1 м³">−</button>
+                <input type="range" id="volumeRange" class="control-deck__range" min="3" max="100" value="10" step="1" aria-valuemin="3" aria-valuemax="100" aria-valuenow="10" aria-describedby="volumeHint volumeError">
+                <button type="button" class="control-deck__step" id="volumeUp" aria-label="Увеличить объём на 1 м³">+</button>
+              </div>
+              <p class="control-deck__hint" id="volumeHint">Потяните ползунок или используйте +/− · скидка 5% от 50 м³</p>
+              <input type="hidden" id="volume" name="volume" value="10">
+              <span class="control-deck__error" id="volumeError" role="alert"></span>
+            </section>
+
+            <section class="calc-panel__card calc-panel__card--total control-deck__output" id="calcPreview">
+              <header class="calc-panel__card-head">
+                <span class="calc-panel__step">03</span>
+                <h3 class="calc-panel__card-title">Смета</h3>
+              </header>
+              <dl class="calc-breakdown">
+                <div class="calc-breakdown__row">
+                  <dt>Марка × объём</dt>
+                  <dd id="calcBreakdownLine">M300 × 10 м³</dd>
+                </div>
+                <div class="calc-breakdown__row">
+                  <dt>Тариф</dt>
+                  <dd id="calcBreakdownRate">5 100 ₽/м³</dd>
+                </div>
+                <div class="calc-breakdown__row calc-breakdown__row--discount" id="calcBreakdownDiscountRow" hidden>
+                  <dt>Скидка 5%</dt>
+                  <dd id="calcBreakdownDiscount">−0 ₽</dd>
+                </div>
+              </dl>
+              <div class="calc-panel__total">
+                <span class="control-deck__output-label">К оплате</span>
+                <div class="calc-panel__total-row">
+                  <span class="control-deck__output-old" id="calcPreviewOld" hidden></span>
+                  <span class="control-deck__output-badge" id="calcPreviewBadge" hidden>−5%</span>
+                  <strong class="calc-panel__total-value" id="calcPreviewValue">51 000 ₽</strong>
+                </div>
+              </div>
+            </section>
+
+            <div class="calc-panel__actions control-deck__actions">
+              <button type="submit" class="btn btn--accent btn--lg btn--block" id="calcSubmitBtn">
+                <span class="btn__label">Оставить заявку</span>
+              </button>
+              <button type="button" class="btn btn--ghost btn--block" data-scroll="#contact" id="calcToContact">
+                Контакты
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section figures" id="about">
+      <div class="section__shell">
+        <header class="chapter reveal">
+          <div class="chapter__row">
+            <span class="chapter__index">05</span>
+            <span class="chapter__rule" aria-hidden="true"></span>
+          </div>
+          <h2 class="chapter__title">Масштаб работы</h2>
+        </header>
+        <div class="figures__grid">
+          <div class="figure figure--lead reveal">
+            <span class="figure__value"><span data-count="12">0</span></span>
+            <span class="figure__suffix">лет</span>
+            <span class="figure__label">на рынке Москвы</span>
+          </div>
+          <div class="figure reveal">
+            <span class="figure__value"><span data-count="2500">0</span><span class="figure__plus">+</span></span>
+            <span class="figure__label">доставок</span>
+          </div>
+          <div class="figure reveal">
+            <span class="figure__value"><span data-count="98">0</span><span class="figure__suffix">%</span></span>
+            <span class="figure__label">возвращаются</span>
+          </div>
+          <div class="figure figure--live reveal">
+            <span class="figure__value">24/7</span>
+            <span class="figure__label">диспетчерская</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section voices" id="testimonials">
+      <div class="section__shell">
+        <header class="chapter reveal">
+          <div class="chapter__row">
+            <span class="chapter__index">06</span>
+            <span class="chapter__rule" aria-hidden="true"></span>
+          </div>
+          <h2 class="chapter__title">Голоса объектов</h2>
+        </header>
+        <div class="voices__layout">
+          <blockquote class="voice voice--feature reveal">
+            <span class="voice__mark" aria-hidden="true">«</span>
+            <p>Работаем на трёх объектах. Стабильное качество, ночные подачи без срывов графика.</p>
+            <footer class="voice__footer">
+              <cite>СтройМонолит ООО</cite>
+              <span class="voice__meta">Москва · генподряд</span>
+            </footer>
+          </blockquote>
+          <div class="voices__stack">
+            <blockquote class="voice reveal">
+              <p>Заказывали М300 на фундамент коттеджа. Привезли точно в окно, паспорт качества на руках.</p>
+              <footer class="voice__footer">
+                <cite>Алексей К.</cite>
+                <span class="voice__meta">Одинцово</span>
+              </footer>
+            </blockquote>
+            <blockquote class="voice reveal">
+              <p>Срочно в субботу — к 18:00 залили плиту. Цена как озвучили, без доплат.</p>
+              <footer class="voice__footer">
+                <cite>Марина В.</cite>
+                <span class="voice__meta">Склад</span>
+              </footer>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-panel" aria-labelledby="cta-panel-title">
+      <div class="section__shell cta-panel__inner reveal">
+        <div class="cta-panel__copy">
+          <span class="cta-panel__index">07</span>
+          <h2 id="cta-panel-title">Нужен бетон <em>на завтра?</em></h2>
+          <p>Заявка до 14:00 — доставка в тот же день по Москве и области.</p>
+        </div>
+        <button type="button" class="btn btn--accent btn--lg" data-scroll="#contact">Получить расчёт</button>
+      </div>
+    </section>
+
+    <section class="section inquiry" id="contact">
+      <div class="section__shell inquiry__shell">
+        <div class="inquiry__info reveal">
+          <header class="chapter chapter--compact">
+            <div class="chapter__row">
+              <span class="chapter__index">08</span>
+              <span class="chapter__rule" aria-hidden="true"></span>
+            </div>
+            <h2 class="chapter__title">Оставьте заявку</h2>
+          </header>
+          <p class="inquiry__lede">Перезвоним за 15 минут. Уточним объём, марку и адрес.</p>
+          <div class="inquiry__contacts">
+            <a href="tel:+79991234567" class="inquiry__tel">+7 (999) 123-45-67</a>
+            <p>г. Москва, ул. Промышленная, 12</p>
+            <p>Пн–Вс · круглосуточно</p>
+          </div>
+        </div>
+        <form class="inquiry__form reveal" id="contactForm" novalidate>
+          <div class="inquiry__field" id="contactGradeField" hidden>
+            <label for="contactGrade">Марка бетона</label>
+            <select id="contactGrade" name="grade" class="inquiry__input">
+              <option value="">Выберите марку</option>
+              <option value="M100">M100 — 3 500 ₽/м³</option>
+              <option value="M200">M200 — 4 200 ₽/м³</option>
+              <option value="M300">M300 — 5 100 ₽/м³</option>
+              <option value="M400">M400 — 6 200 ₽/м³</option>
+            </select>
+          </div>
+          <div class="inquiry__field">
+            <label for="name">Имя</label>
+            <input type="text" id="name" name="name" class="inquiry__input" placeholder="Иван Иванов" required autocomplete="name">
+            <span class="inquiry__error" id="nameError" role="alert"></span>
+          </div>
+          <div class="inquiry__field">
+            <label for="phone">Телефон</label>
+            <input type="tel" id="phone" name="phone" class="inquiry__input" placeholder="+7 (999) 123-45-67" required autocomplete="tel">
+            <span class="inquiry__error" id="phoneError" role="alert"></span>
+          </div>
+          <button type="submit" class="btn btn--accent btn--block" id="contactSubmitBtn">
+            <span class="btn__label">Отправить</span>
+          </button>
+          <p class="inquiry__legal">Нажимая кнопку, вы соглашаетесь на обработку персональных данных</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="section__shell footer__shell">
+      <a href="#hero" class="logo logo--footer">
+        <span class="logo__mono">BT</span>
+        <span class="logo__word">Бетон<span>Транс</span></span>
+      </a>
+      <nav class="footer__nav" aria-label="Навигация в подвале">
+        <a href="#advantages">Преимущества</a>
+        <a href="#services">Марки</a>
+        <a href="#process">Процесс</a>
+        <a href="#calculator">Расчёт</a>
+        <a href="#testimonials">Отзывы</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+      <div class="footer__meta">
+        <a href="tel:+79991234567">+7 (999) 123-45-67</a>
+        <p>© 2026 БетонТранс</p>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-top" id="backTop" aria-label="Наверх" hidden>
+    <svg width="18" height="18" viewBox="0 0 20 20" fill="none"><path d="M10 15V5M5 10l5-5 5 5" stroke="currentColor" stroke-width="1.2"/></svg>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true" hidden>
+    <span class="toast__icon" aria-hidden="true"></span>
+    <span class="toast__text">Всё успешно! Заявка принята.</span>
+  </div>
+
+  <aside class="dock" id="dock" aria-label="Быстрые действия" hidden>
+    <button type="button" class="dock__btn" data-scroll="#calculator">
+      <span>Расчёт</span>
+    </button>
+    <a href="tel:+79991234567" class="dock__btn dock__btn--call">
+      <span>Позвонить</span>
+    </a>
+  </aside>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
